@@ -1,0 +1,21 @@
+# Data and images
+data/
+*.npz
+*.npy
+*.jpg
+*.jpeg
+*.JPEG
+*.png
+!results/figures/*.png
+
+# Model weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
