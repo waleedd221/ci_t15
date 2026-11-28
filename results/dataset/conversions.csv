@@ -1,0 +1,227 @@
+file,class,source,action
+n02110806_1871.JPEG,basenji,trainval,converted L->RGB
+n02110806_2585.JPEG,basenji,trainval,converted L->RGB
+n02110806_2672.JPEG,basenji,trainval,converted L->RGB
+n02110806_2798.JPEG,basenji,trainval,converted L->RGB
+n02110806_3156.JPEG,basenji,trainval,converted L->RGB
+n02110806_3595.JPEG,basenji,trainval,converted L->RGB
+n02110806_5328.JPEG,basenji,trainval,converted L->RGB
+n02110806_992.JPEG,basenji,trainval,converted L->RGB
+n02110958_10556.JPEG,pug,trainval,converted L->RGB
+n02110958_10557.JPEG,pug,trainval,converted L->RGB
+n02110958_1059.JPEG,pug,trainval,converted L->RGB
+n02110958_11050.JPEG,pug,trainval,converted L->RGB
+n02110958_1139.JPEG,pug,trainval,converted L->RGB
+n02110958_12098.JPEG,pug,trainval,converted L->RGB
+n02110958_14838.JPEG,pug,trainval,converted L->RGB
+n02110958_14963.JPEG,pug,trainval,converted L->RGB
+n02110958_15441.JPEG,pug,trainval,converted L->RGB
+n02110958_15949.JPEG,pug,trainval,converted L->RGB
+n02110958_16064.JPEG,pug,trainval,converted L->RGB
+n02110958_16276.JPEG,pug,trainval,converted L->RGB
+n02110958_172.JPEG,pug,trainval,converted L->RGB
+n02110958_1974.JPEG,pug,trainval,converted L->RGB
+n02110958_2533.JPEG,pug,trainval,converted L->RGB
+n02110958_2669.JPEG,pug,trainval,converted L->RGB
+n02110958_2758.JPEG,pug,trainval,converted L->RGB
+n02110958_2833.JPEG,pug,trainval,converted L->RGB
+n02110958_3629.JPEG,pug,trainval,converted L->RGB
+n02110958_3713.JPEG,pug,trainval,converted L->RGB
+n02110958_3914.JPEG,pug,trainval,converted L->RGB
+n02110958_4222.JPEG,pug,trainval,converted L->RGB
+n02110958_4332.JPEG,pug,trainval,converted L->RGB
+n02110958_443.JPEG,pug,trainval,converted L->RGB
+n02110958_4607.JPEG,pug,trainval,converted L->RGB
+n02110958_5761.JPEG,pug,trainval,converted L->RGB
+n02110958_595.JPEG,pug,trainval,converted L->RGB
+n02110958_610.JPEG,pug,trainval,converted L->RGB
+n02110958_6146.JPEG,pug,trainval,converted L->RGB
+n02110958_6270.JPEG,pug,trainval,converted L->RGB
+n02110958_6877.JPEG,pug,trainval,converted L->RGB
+n02110958_6926.JPEG,pug,trainval,converted L->RGB
+n02110958_7773.JPEG,pug,trainval,converted L->RGB
+n02110958_7910.JPEG,pug,trainval,converted L->RGB
+n02110958_7918.JPEG,pug,trainval,converted L->RGB
+n02110958_804.JPEG,pug,trainval,converted L->RGB
+n02110958_8352.JPEG,pug,trainval,converted L->RGB
+n02110958_8636.JPEG,pug,trainval,converted L->RGB
+n02110958_8811.JPEG,pug,trainval,converted L->RGB
+n02120505_11165.JPEG,grey fox,trainval,converted L->RGB
+n02120505_14663.JPEG,grey fox,trainval,converted L->RGB
+n02120505_14971.JPEG,grey fox,trainval,converted L->RGB
+n02120505_15958.JPEG,grey fox,trainval,converted L->RGB
+n02120505_15991.JPEG,grey fox,trainval,converted L->RGB
+n02120505_19078.JPEG,grey fox,trainval,converted L->RGB
+n02120505_23481.JPEG,grey fox,trainval,converted L->RGB
+n02120505_588.JPEG,grey fox,trainval,converted L->RGB
+n02132136_18518.JPEG,brown bear,trainval,converted L->RGB
+n02177972_1879.JPEG,weevil,trainval,converted L->RGB
+n02177972_3648.JPEG,weevil,trainval,converted L->RGB
+n02841315_1056.JPEG,binoculars,trainval,converted L->RGB
+n02841315_10974.JPEG,binoculars,trainval,converted L->RGB
+n02841315_11005.JPEG,binoculars,trainval,converted L->RGB
+n02841315_11348.JPEG,binoculars,trainval,converted L->RGB
+n02841315_11703.JPEG,binoculars,trainval,converted L->RGB
+n02841315_12027.JPEG,binoculars,trainval,converted L->RGB
+n02841315_12730.JPEG,binoculars,trainval,converted L->RGB
+n02841315_12769.JPEG,binoculars,trainval,converted L->RGB
+n02841315_12927.JPEG,binoculars,trainval,converted L->RGB
+n02841315_13777.JPEG,binoculars,trainval,converted L->RGB
+n02841315_13877.JPEG,binoculars,trainval,converted L->RGB
+n02841315_16312.JPEG,binoculars,trainval,converted L->RGB
+n02841315_16424.JPEG,binoculars,trainval,converted L->RGB
+n02841315_16472.JPEG,binoculars,trainval,converted L->RGB
+n02841315_16545.JPEG,binoculars,trainval,converted L->RGB
+n02841315_16886.JPEG,binoculars,trainval,converted L->RGB
+n02841315_17171.JPEG,binoculars,trainval,converted L->RGB
+n02841315_19463.JPEG,binoculars,trainval,converted L->RGB
+n02841315_20176.JPEG,binoculars,trainval,converted L->RGB
+n02841315_2122.JPEG,binoculars,trainval,converted L->RGB
+n02841315_21700.JPEG,binoculars,trainval,converted L->RGB
+n02841315_2266.JPEG,binoculars,trainval,converted L->RGB
+n02841315_22879.JPEG,binoculars,trainval,converted L->RGB
+n02841315_22995.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23110.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23210.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23291.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23386.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23526.JPEG,binoculars,trainval,converted L->RGB
+n02841315_23607.JPEG,binoculars,trainval,converted L->RGB
+n02841315_24366.JPEG,binoculars,trainval,converted L->RGB
+n02841315_24423.JPEG,binoculars,trainval,converted L->RGB
+n02841315_24575.JPEG,binoculars,trainval,converted L->RGB
+n02841315_25085.JPEG,binoculars,trainval,converted L->RGB
+n02841315_2630.JPEG,binoculars,trainval,converted L->RGB
+n02841315_3061.JPEG,binoculars,trainval,converted L->RGB
+n02841315_3475.JPEG,binoculars,trainval,converted L->RGB
+n02841315_35512.JPEG,binoculars,trainval,converted L->RGB
+n02841315_38209.JPEG,binoculars,trainval,converted L->RGB
+n02841315_3932.JPEG,binoculars,trainval,converted L->RGB
+n02841315_39419.JPEG,binoculars,trainval,converted L->RGB
+n02841315_40699.JPEG,binoculars,trainval,converted L->RGB
+n02841315_4359.JPEG,binoculars,trainval,converted L->RGB
+n02841315_4360.JPEG,binoculars,trainval,converted L->RGB
+n02841315_52882.JPEG,binoculars,trainval,converted L->RGB
+n02841315_5302.JPEG,binoculars,trainval,converted L->RGB
+n02841315_5665.JPEG,binoculars,trainval,converted L->RGB
+n02841315_5742.JPEG,binoculars,trainval,converted L->RGB
+n02841315_5979.JPEG,binoculars,trainval,converted L->RGB
+n02841315_62009.JPEG,binoculars,trainval,converted L->RGB
+n02841315_6488.JPEG,binoculars,trainval,converted L->RGB
+n02841315_6649.JPEG,binoculars,trainval,converted L->RGB
+n02841315_6940.JPEG,binoculars,trainval,converted L->RGB
+n02841315_7223.JPEG,binoculars,trainval,converted L->RGB
+n02841315_7506.JPEG,binoculars,trainval,converted L->RGB
+n02841315_7648.JPEG,binoculars,trainval,converted L->RGB
+n02841315_893.JPEG,binoculars,trainval,converted L->RGB
+n02841315_8951.JPEG,binoculars,trainval,converted L->RGB
+n02841315_9686.JPEG,binoculars,trainval,converted L->RGB
+n02841315_9771.JPEG,binoculars,trainval,converted L->RGB
+n02841315_9797.JPEG,binoculars,trainval,converted L->RGB
+n03376595_10085.JPEG,folding chair,trainval,converted L->RGB
+n03376595_10111.JPEG,folding chair,trainval,converted L->RGB
+n03376595_11267.JPEG,folding chair,trainval,converted L->RGB
+n03376595_12103.JPEG,folding chair,trainval,converted L->RGB
+n03376595_12302.JPEG,folding chair,trainval,converted L->RGB
+n03376595_1249.JPEG,folding chair,trainval,converted L->RGB
+n03376595_12527.JPEG,folding chair,trainval,converted L->RGB
+n03376595_1394.JPEG,folding chair,trainval,converted L->RGB
+n03376595_150.JPEG,folding chair,trainval,converted L->RGB
+n03376595_1553.JPEG,folding chair,trainval,converted L->RGB
+n03376595_17551.JPEG,folding chair,trainval,converted L->RGB
+n03376595_18185.JPEG,folding chair,trainval,converted L->RGB
+n03376595_18485.JPEG,folding chair,trainval,converted L->RGB
+n03376595_2228.JPEG,folding chair,trainval,converted L->RGB
+n03376595_2301.JPEG,folding chair,trainval,converted L->RGB
+n03376595_2406.JPEG,folding chair,trainval,converted L->RGB
+n03376595_2539.JPEG,folding chair,trainval,converted L->RGB
+n03376595_2715.JPEG,folding chair,trainval,converted L->RGB
+n03376595_274.JPEG,folding chair,trainval,converted L->RGB
+n03376595_4168.JPEG,folding chair,trainval,converted L->RGB
+n03376595_4251.JPEG,folding chair,trainval,converted L->RGB
+n03376595_5356.JPEG,folding chair,trainval,converted L->RGB
+n03376595_6525.JPEG,folding chair,trainval,converted L->RGB
+n03376595_6565.JPEG,folding chair,trainval,converted L->RGB
+n03376595_6674.JPEG,folding chair,trainval,converted L->RGB
+n03376595_6930.JPEG,folding chair,trainval,converted L->RGB
+n03376595_8279.JPEG,folding chair,trainval,converted L->RGB
+n03376595_8328.JPEG,folding chair,trainval,converted L->RGB
+n03376595_8339.JPEG,folding chair,trainval,converted L->RGB
+n03376595_9017.JPEG,folding chair,trainval,converted L->RGB
+n03376595_9332.JPEG,folding chair,trainval,converted L->RGB
+n03376595_9575.JPEG,folding chair,trainval,converted L->RGB
+n03376595_9807.JPEG,folding chair,trainval,converted L->RGB
+n03529860_21134.JPEG,home theater,trainval,converted L->RGB
+n04404412_10024.JPEG,television,trainval,converted L->RGB
+n04404412_11313.JPEG,television,trainval,converted L->RGB
+n04404412_12055.JPEG,television,trainval,converted L->RGB
+n04404412_13066.JPEG,television,trainval,converted L->RGB
+n04404412_13409.JPEG,television,trainval,converted L->RGB
+n04404412_13511.JPEG,television,trainval,converted L->RGB
+n04404412_13608.JPEG,television,trainval,converted L->RGB
+n04404412_15168.JPEG,television,trainval,converted L->RGB
+n04404412_16361.JPEG,television,trainval,converted L->RGB
+n04404412_16733.JPEG,television,trainval,converted L->RGB
+n04404412_17817.JPEG,television,trainval,converted L->RGB
+n04404412_18104.JPEG,television,trainval,converted L->RGB
+n04404412_18681.JPEG,television,trainval,converted L->RGB
+n04404412_18918.JPEG,television,trainval,converted L->RGB
+n04404412_19472.JPEG,television,trainval,converted L->RGB
+n04404412_19638.JPEG,television,trainval,converted L->RGB
+n04404412_19853.JPEG,television,trainval,converted L->RGB
+n04404412_21127.JPEG,television,trainval,converted L->RGB
+n04404412_22483.JPEG,television,trainval,converted L->RGB
+n04404412_23089.JPEG,television,trainval,converted L->RGB
+n04404412_23714.JPEG,television,trainval,converted L->RGB
+n04404412_23739.JPEG,television,trainval,converted L->RGB
+n04404412_23829.JPEG,television,trainval,converted L->RGB
+n04404412_2393.JPEG,television,trainval,converted L->RGB
+n04404412_24063.JPEG,television,trainval,converted L->RGB
+n04404412_2412.JPEG,television,trainval,converted L->RGB
+n04404412_24496.JPEG,television,trainval,converted L->RGB
+n04404412_24675.JPEG,television,trainval,converted L->RGB
+n04404412_24732.JPEG,television,trainval,converted L->RGB
+n04404412_24872.JPEG,television,trainval,converted L->RGB
+n04404412_25004.JPEG,television,trainval,converted L->RGB
+n04404412_25317.JPEG,television,trainval,converted L->RGB
+n04404412_25323.JPEG,television,trainval,converted L->RGB
+n04404412_25437.JPEG,television,trainval,converted L->RGB
+n04404412_25451.JPEG,television,trainval,converted L->RGB
+n04404412_25833.JPEG,television,trainval,converted L->RGB
+n04404412_26191.JPEG,television,trainval,converted L->RGB
+n04404412_26510.JPEG,television,trainval,converted L->RGB
+n04404412_26704.JPEG,television,trainval,converted L->RGB
+n04404412_33597.JPEG,television,trainval,converted L->RGB
+n04404412_35022.JPEG,television,trainval,converted L->RGB
+n04404412_36158.JPEG,television,trainval,converted L->RGB
+n04404412_37792.JPEG,television,trainval,converted L->RGB
+n04404412_38408.JPEG,television,trainval,converted L->RGB
+n04404412_38797.JPEG,television,trainval,converted L->RGB
+n04404412_391.JPEG,television,trainval,converted L->RGB
+n04404412_4138.JPEG,television,trainval,converted L->RGB
+n04404412_42838.JPEG,television,trainval,converted L->RGB
+n04404412_4473.JPEG,television,trainval,converted L->RGB
+n04404412_48051.JPEG,television,trainval,converted L->RGB
+n04404412_4852.JPEG,television,trainval,converted L->RGB
+n04404412_5053.JPEG,television,trainval,converted L->RGB
+n04404412_6553.JPEG,television,trainval,converted L->RGB
+n04404412_6655.JPEG,television,trainval,converted L->RGB
+n04404412_7071.JPEG,television,trainval,converted L->RGB
+n04404412_7176.JPEG,television,trainval,converted L->RGB
+n04404412_7852.JPEG,television,trainval,converted L->RGB
+n04404412_8041.JPEG,television,trainval,converted L->RGB
+n04404412_8335.JPEG,television,trainval,converted L->RGB
+n04404412_8825.JPEG,television,trainval,converted L->RGB
+n04404412_8880.JPEG,television,trainval,converted L->RGB
+n04404412_9097.JPEG,television,trainval,converted L->RGB
+n04404412_995.JPEG,television,trainval,converted L->RGB
+n07860988_10549.JPEG,dough,trainval,converted L->RGB
+n07860988_12567.JPEG,dough,trainval,converted L->RGB
+n07860988_13958.JPEG,dough,trainval,converted L->RGB
+n07860988_2212.JPEG,dough,trainval,converted L->RGB
+n07860988_22241.JPEG,dough,trainval,converted L->RGB
+n07860988_4685.JPEG,dough,trainval,converted L->RGB
+n07860988_504.JPEG,dough,trainval,converted L->RGB
+ILSVRC2012_val_00032772.JPEG,binoculars,test,converted L->RGB
+ILSVRC2012_val_00039447.JPEG,binoculars,test,converted L->RGB
+ILSVRC2012_val_00040795.JPEG,folding chair,test,converted L->RGB

@@ -1,0 +1,16 @@
+{
+  "size": 64,
+  "seed": 474,
+  "val_fraction": 0.1,
+  "label_fraction": 0.1,
+  "resize": "RGB convert, short side -> 64 bicubic, centre crop 64x64",
+  "n_train": 11700,
+  "n_val": 1300,
+  "n_test": 500,
+  "n_train10": 1170,
+  "excluded": [],
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pillow": "13.0.0",
+  "npz_sha256": "c07bd6f6da50e11738e0b1dbf31324ebade017fa0dab60ece389cf325bcb5abc"
+}
