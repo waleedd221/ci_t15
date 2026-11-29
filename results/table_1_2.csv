@@ -1,0 +1,5 @@
+run,latent,denoise,VAL MSE,training time (s),peak GPU memory (MB),parameters
+run1_default,64,False,0.014,29.8,360.7,1243203
+run2_latent32,32,False,0.01891,28.3,351.8,718883
+run3_latent128,128,False,0.01018,31.6,375.7,2291843
+run4_denoise,64,True,0.01425,32.3,363.3,1243203
