@@ -1,5 +1,5 @@
 # Data and images
-data/
+/data/
 *.npz
 *.npy
 *.jpg
