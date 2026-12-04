@@ -1,0 +1,131 @@
+{
+    "run_id": "baseline_10_seed42",
+    "model": "supervised_baseline",
+    "label_fraction": 0.1,
+    "seed": 42,
+    "member": "Hana Alaa",
+    "commit": "89d8cda346803871c67da9901035fb6ef90109c0",
+    "timestamp": "2026-12-03T23:23:37.575046+00:00",
+    "gpu": "Tesla T4",
+    "config": {
+        "num_classes": 10,
+        "image_size": 64,
+        "batch_size": 128,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_steps": 3000,
+        "val_interval": 100,
+        "patience": 5,
+        "loss": "CrossEntropyLoss",
+        "selection_metric": "macro_f1",
+        "seeds": [
+            42,
+            43,
+            44
+        ],
+        "max_tuning_trials": 8,
+        "augmentation": {
+            "horizontal_flip": 0.5,
+            "random_crop_padding": 4
+        },
+        "latent_dim": 128,
+        "classification_head": "linear",
+        "initialization": "random"
+    },
+    "status": "completed",
+    "best_step": 500,
+    "actual_steps": 1000,
+    "best_val_metrics": {
+        "accuracy": 0.44,
+        "macro_f1": 0.43727364311531564,
+        "loss": 2.1539368647795456
+    },
+    "training_time_seconds": 37.77796159599984,
+    "peak_gpu_memory_mb": 94.08740234375,
+    "total_parameters": 1143242,
+    "trainable_parameters": 1143242,
+    "history": [
+        {
+            "step": 100,
+            "train_loss": 1.9398495595067995,
+            "val_loss": 1.892918705206651,
+            "val_accuracy": 0.35846153846153844,
+            "val_macro_f1": 0.33144126766458404
+        },
+        {
+            "step": 200,
+            "train_loss": 1.5844965521086993,
+            "val_loss": 1.801445436477661,
+            "val_accuracy": 0.3923076923076923,
+            "val_macro_f1": 0.3924016616339556
+        },
+        {
+            "step": 300,
+            "train_loss": 1.3154703520913409,
+            "val_loss": 1.8341945736224834,
+            "val_accuracy": 0.4107692307692308,
+            "val_macro_f1": 0.40938541440071463
+        },
+        {
+            "step": 400,
+            "train_loss": 1.0759692395140983,
+            "val_loss": 1.9694767631017245,
+            "val_accuracy": 0.4276923076923077,
+            "val_macro_f1": 0.42608579994628953
+        },
+        {
+            "step": 500,
+            "train_loss": 0.8705293191396273,
+            "val_loss": 2.1539368647795456,
+            "val_accuracy": 0.44,
+            "val_macro_f1": 0.43727364311531564
+        },
+        {
+            "step": 600,
+            "train_loss": 0.672604058675277,
+            "val_loss": 2.656009880946233,
+            "val_accuracy": 0.4023076923076923,
+            "val_macro_f1": 0.39145294738219305
+        },
+        {
+            "step": 700,
+            "train_loss": 0.5409373035746762,
+            "val_loss": 2.771035054280208,
+            "val_accuracy": 0.4369230769230769,
+            "val_macro_f1": 0.43248078282172003
+        },
+        {
+            "step": 800,
+            "train_loss": 0.4311338132721746,
+            "val_loss": 3.046525336779081,
+            "val_accuracy": 0.4376923076923077,
+            "val_macro_f1": 0.43304338698253825
+        },
+        {
+            "step": 900,
+            "train_loss": 0.3581789769856339,
+            "val_loss": 3.2565715056199296,
+            "val_accuracy": 0.41923076923076924,
+            "val_macro_f1": 0.41884886750729977
+        },
+        {
+            "step": 1000,
+            "train_loss": 0.2653159841742271,
+            "val_loss": 3.5112643946134128,
+            "val_accuracy": 0.43153846153846154,
+            "val_macro_f1": 0.42670298116134475
+        }
+    ],
+    "checkpoint": "/content/drive/MyDrive/CI_T15/checkpoints/baseline_10_seed42.pt",
+    "checkpoint_sha256": "d7f2f5403afd6adc86a76ca06530a354654a07150bde3ffb4052e7917df5a780",
+    "test_metrics": {
+        "accuracy": 0.396,
+        "macro_f1": 0.3900198749118581,
+        "loss": 2.4296792526245117,
+        "inference_mean_ms": 1.342027800010328,
+        "inference_std_ms": 0.9194337326255347,
+        "inference_batch_size": 1,
+        "inference_repeats": 100
+    }
+}
