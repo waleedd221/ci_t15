@@ -1,0 +1,20 @@
+{
+    "model": "pretrained_resnet18",
+    "run_id": "resnet18_100_official_trial03",
+    "selection_metric": "val_macro_f1",
+    "labels_percent": 100,
+    "seed": 42,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "best_step": 700,
+    "val_metrics": {
+        "accuracy": 0.8738461538461538,
+        "macro_f1": 0.8732243155948941,
+        "loss": 0.44967970289863074
+    },
+    "checkpoint_filename": "resnet18_100_official_trial03.pt",
+    "checkpoint_sha256": "0b38a7ab214055f5c2107c615e187c45919931b167b9ba439356e8c4a2ced81c",
+    "training_commit": "97f63d8ed4eb93a9458043461015ae3a6fd2c3f0",
+    "official_trials_completed": 4,
+    "test_used_for_selection": false
+}
