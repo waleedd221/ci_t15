@@ -1,0 +1,145 @@
+{
+    "run_id": "finetuned_10_seed43",
+    "model": "finetuned_encoder",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "member": "Waleed",
+    "commit": "f55c845",
+    "timestamp": "2026-12-05T14:28:19.795860+00:00",
+    "gpu": "Tesla T4",
+    "config": {
+        "num_classes": 10,
+        "image_size": 64,
+        "batch_size": 128,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.001,
+        "max_steps": 3000,
+        "val_interval": 100,
+        "patience": 5,
+        "loss": "CrossEntropyLoss",
+        "selection_metric": "macro_f1",
+        "seeds": [
+            42,
+            43,
+            44
+        ],
+        "max_tuning_trials": 8,
+        "augmentation": {
+            "horizontal_flip": 0.5,
+            "random_crop_padding": 4
+        },
+        "latent_dim": 128,
+        "classification_head": "linear",
+        "initialization": "autoencoder encoder (run3_latent128); head random",
+        "autoencoder_checkpoint": "/content/drive/MyDrive/ci_t15/runs/run3_latent128_final.pt",
+        "autoencoder_sha256": "ddff4899c0ab4e4a6a89b7726604ddd51de9d0741a8f22e846f3734b56e2e3ec"
+    },
+    "status": "completed",
+    "best_step": 800,
+    "actual_steps": 1300,
+    "best_val_metrics": {
+        "accuracy": 0.42230769230769233,
+        "macro_f1": 0.4157769799805819,
+        "loss": 3.3748280253777136
+    },
+    "training_time_seconds": 49.32001308500003,
+    "peak_gpu_memory_mb": 96.4267578125,
+    "total_parameters": 1143242,
+    "trainable_parameters": 1143242,
+    "history": [
+        {
+            "step": 100,
+            "train_loss": 1.8255901795982297,
+            "val_loss": 1.777391921190115,
+            "val_accuracy": 0.3853846153846154,
+            "val_macro_f1": 0.38582870366677224
+        },
+        {
+            "step": 200,
+            "train_loss": 1.348590704090575,
+            "val_loss": 1.828103013772231,
+            "val_accuracy": 0.4084615384615385,
+            "val_macro_f1": 0.4120033176182309
+        },
+        {
+            "step": 300,
+            "train_loss": 1.056785184358939,
+            "val_loss": 2.070376826799833,
+            "val_accuracy": 0.4207692307692308,
+            "val_macro_f1": 0.40986176415826847
+        },
+        {
+            "step": 400,
+            "train_loss": 0.8127931602744974,
+            "val_loss": 2.418320594934317,
+            "val_accuracy": 0.41307692307692306,
+            "val_macro_f1": 0.41501659089620063
+        },
+        {
+            "step": 500,
+            "train_loss": 0.6470395321112413,
+            "val_loss": 2.6200057987066416,
+            "val_accuracy": 0.4153846153846154,
+            "val_macro_f1": 0.40867153727257977
+        },
+        {
+            "step": 600,
+            "train_loss": 0.48602856725709054,
+            "val_loss": 2.863594876436087,
+            "val_accuracy": 0.4046153846153846,
+            "val_macro_f1": 0.39699778634148164
+        },
+        {
+            "step": 700,
+            "train_loss": 0.397119136644989,
+            "val_loss": 3.2098356158916768,
+            "val_accuracy": 0.40692307692307694,
+            "val_macro_f1": 0.40445635377558176
+        },
+        {
+            "step": 800,
+            "train_loss": 0.34824890488297,
+            "val_loss": 3.3748280253777136,
+            "val_accuracy": 0.42230769230769233,
+            "val_macro_f1": 0.4157769799805819
+        },
+        {
+            "step": 900,
+            "train_loss": 0.27373172694673903,
+            "val_loss": 3.699088744383592,
+            "val_accuracy": 0.4153846153846154,
+            "val_macro_f1": 0.4113696116393865
+        },
+        {
+            "step": 1000,
+            "train_loss": 0.2514844281474749,
+            "val_loss": 3.680198284295889,
+            "val_accuracy": 0.39692307692307693,
+            "val_macro_f1": 0.39752882339631185
+        },
+        {
+            "step": 1100,
+            "train_loss": 0.20954798103747968,
+            "val_loss": 3.806076920582698,
+            "val_accuracy": 0.4084615384615385,
+            "val_macro_f1": 0.4050930495152122
+        },
+        {
+            "step": 1200,
+            "train_loss": 0.2022051728122,
+            "val_loss": 4.168598144971408,
+            "val_accuracy": 0.4,
+            "val_macro_f1": 0.39848943507172324
+        },
+        {
+            "step": 1300,
+            "train_loss": 0.18054320708681376,
+            "val_loss": 4.190531042539156,
+            "val_accuracy": 0.4046153846153846,
+            "val_macro_f1": 0.4019247293730691
+        }
+    ],
+    "checkpoint": "/content/drive/MyDrive/ci_t15/classifiers/finetuned/finetuned_10_seed43.pt",
+    "checkpoint_sha256": "873f4848cbdc3aecfc487209680632041532e118b8d610c664bc27c327699208"
+}
