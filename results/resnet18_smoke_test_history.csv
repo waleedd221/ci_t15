@@ -1,0 +1,2 @@
+step,train_loss,train_accuracy,val_loss,val_accuracy,val_macro_f1,best_macro_f1,patience_counter,elapsed_seconds
+5,1.7431502103805543,0.4375,4.451482430971586,0.39692307692307693,0.42020101437719876,0.42020101437719876,0,2.764129864999859
