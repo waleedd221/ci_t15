@@ -1,0 +1,146 @@
+{
+    "run_id": "resnet18_100_official_trial04",
+    "model": "pretrained_resnet18",
+    "label_fraction": 1.0,
+    "seed": 42,
+    "member": "Omar Ashraf Abdelraouf",
+    "commit": "97f63d8ed4eb93a9458043461015ae3a6fd2c3f0",
+    "timestamp": "2026-12-05T14:51:56.672287+00:00",
+    "gpu": "Tesla T4",
+    "config": {
+        "num_classes": 10,
+        "image_size": 64,
+        "batch_size": 128,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.001,
+        "max_steps": 3000,
+        "val_interval": 100,
+        "patience": 5,
+        "loss": "CrossEntropyLoss",
+        "selection_metric": "macro_f1",
+        "seeds": [
+            42,
+            43,
+            44
+        ],
+        "max_tuning_trials": 8,
+        "augmentation": {
+            "horizontal_flip": 0.5,
+            "random_crop_padding": 4
+        },
+        "architecture": "resnet18",
+        "initialization": "ImageNet-1k",
+        "pretrained_weights": "IMAGENET1K_V1",
+        "fine_tuning": "all_layers",
+        "classification_head": "linear_512_to_10",
+        "num_workers": 0,
+        "normalization": {
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "labels_percent": 100,
+        "trial_number": 4
+    },
+    "status": "completed",
+    "best_step": 600,
+    "actual_steps": 1100,
+    "best_val_metrics": {
+        "accuracy": 0.86,
+        "macro_f1": 0.8593055941992314,
+        "loss": 0.5082490233045358
+    },
+    "training_time_seconds": 100.76963323400003,
+    "peak_gpu_memory_mb": 453.60009765625,
+    "total_parameters": 11181642,
+    "trainable_parameters": 11181642,
+    "history": [
+        {
+            "step": 100,
+            "train_loss": 0.7402215922489664,
+            "val_loss": 0.5527834857427157,
+            "val_accuracy": 0.8092307692307692,
+            "val_macro_f1": 0.8074782550087025
+        },
+        {
+            "step": 200,
+            "train_loss": 0.3956527183337693,
+            "val_loss": 0.5438623332977295,
+            "val_accuracy": 0.8215384615384616,
+            "val_macro_f1": 0.8190118178392046
+        },
+        {
+            "step": 300,
+            "train_loss": 0.3035882100186532,
+            "val_loss": 0.5040391145990445,
+            "val_accuracy": 0.8461538461538461,
+            "val_macro_f1": 0.8471394400042251
+        },
+        {
+            "step": 400,
+            "train_loss": 0.23737823227710297,
+            "val_loss": 0.5098251942143991,
+            "val_accuracy": 0.8438461538461538,
+            "val_macro_f1": 0.8412238978562732
+        },
+        {
+            "step": 500,
+            "train_loss": 0.19186072082910774,
+            "val_loss": 0.54352601482318,
+            "val_accuracy": 0.8546153846153847,
+            "val_macro_f1": 0.852211279693531
+        },
+        {
+            "step": 600,
+            "train_loss": 0.14702339006159823,
+            "val_loss": 0.5082490233045358,
+            "val_accuracy": 0.86,
+            "val_macro_f1": 0.8593055941992314
+        },
+        {
+            "step": 700,
+            "train_loss": 0.11872366924249912,
+            "val_loss": 0.5623522985669283,
+            "val_accuracy": 0.8453846153846154,
+            "val_macro_f1": 0.8443728365010289
+        },
+        {
+            "step": 800,
+            "train_loss": 0.12258543369718335,
+            "val_loss": 0.5956041571956414,
+            "val_accuracy": 0.8492307692307692,
+            "val_macro_f1": 0.8478167373886872
+        },
+        {
+            "step": 900,
+            "train_loss": 0.11315906930835469,
+            "val_loss": 0.5895758726505133,
+            "val_accuracy": 0.8461538461538461,
+            "val_macro_f1": 0.8461252526536516
+        },
+        {
+            "step": 1000,
+            "train_loss": 0.09414063825036924,
+            "val_loss": 0.5592263750789257,
+            "val_accuracy": 0.8476923076923077,
+            "val_macro_f1": 0.8467748657399123
+        },
+        {
+            "step": 1100,
+            "train_loss": 0.07643976458604514,
+            "val_loss": 0.5395657996489451,
+            "val_accuracy": 0.8592307692307692,
+            "val_macro_f1": 0.8573910848500953
+        }
+    ],
+    "checkpoint": "/content/gdrive/MyDrive/T15_ResNet18/checkpoints/resnet18_100_official_trial04.pt",
+    "checkpoint_sha256": "0f5dd21238f54a5fdd15cc3c6c169099eec67e6f28cc43b3491fc218f1c3cf80"
+}
