@@ -1,0 +1,35 @@
+{
+  "split": "val_idx.txt",
+  "num_val_samples": 1300,
+  "latent_dim": 128,
+  "active_units_var_gt_0_01": 127,
+  "total_kl_nats": 75.8127,
+  "mean_posterior_std": 0.6245,
+  "cosine_silhouette_score": -0.0123,
+  "nn1_cosine_purity": 0.2762,
+  "nn5_cosine_purity": 0.2365,
+  "top_10_kl_dims": [
+    13,
+    5,
+    108,
+    76,
+    36,
+    63,
+    4,
+    62,
+    58,
+    87
+  ],
+  "top_10_kl_values": [
+    3.0099,
+    2.4732,
+    2.3084,
+    2.0363,
+    1.9802,
+    1.7637,
+    1.7634,
+    1.6628,
+    1.5664,
+    1.5611
+  ]
+}
