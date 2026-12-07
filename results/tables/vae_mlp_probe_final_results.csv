@@ -1,0 +1,2 @@
+run,labels_pct,seed,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,training_time_s,trainable_parameters,frozen_encoder_parameters
+vae_mlp_probe_100_trial01,100.0,42,43.230769230769226,42.97781804100583,38.6,38.64421963195891,2.8,35594,1141952

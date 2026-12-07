@@ -1,0 +1,88 @@
+{
+  "run_id": "vae_mlp_probe_100_trial08",
+  "model": "vae_mlp_probe",
+  "member": "Waleed",
+  "label_fraction": 1.0,
+  "seed": 42,
+  "config": {
+    "batch_size": 128,
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "max_steps": 3000,
+    "val_interval": 100,
+    "patience": 5,
+    "num_classes": 10,
+    "hidden_units": 512,
+    "features": "frozen vae_default encoder, latent means (mu), standardised on TRAIN",
+    "augmentation": "none (saved un-augmented latent vectors)"
+  },
+  "gpu": "Tesla T4",
+  "best_step": 400,
+  "actual_steps": 900,
+  "best_val_metrics": {
+    "accuracy": 0.4246153846153846,
+    "macro_f1": 0.4256262384067166,
+    "loss": 1.773335337638855
+  },
+  "training_time_seconds": 3.054292502999999,
+  "encoding_time_seconds": 2.7380234459999997,
+  "trainable_parameters": 71178,
+  "frozen_encoder_parameters": 1141952,
+  "checkpoint": "/content/drive/MyDrive/ci_t15/classifiers/vae/vae_mlp_probe_100_trial08.pt",
+  "history": [
+    {
+      "step": 100,
+      "train_loss": 1.478064775466919,
+      "val_macro_f1": 0.36748671866215055,
+      "val_accuracy": 0.37615384615384617
+    },
+    {
+      "step": 200,
+      "train_loss": 1.409008264541626,
+      "val_macro_f1": 0.4155286896415844,
+      "val_accuracy": 0.42
+    },
+    {
+      "step": 300,
+      "train_loss": 1.1155669689178467,
+      "val_macro_f1": 0.4100653478292798,
+      "val_accuracy": 0.41384615384615386
+    },
+    {
+      "step": 400,
+      "train_loss": 0.9744640588760376,
+      "val_macro_f1": 0.4256262384067166,
+      "val_accuracy": 0.4246153846153846
+    },
+    {
+      "step": 500,
+      "train_loss": 0.8286131620407104,
+      "val_macro_f1": 0.4062909340332229,
+      "val_accuracy": 0.4107692307692308
+    },
+    {
+      "step": 600,
+      "train_loss": 0.6815015077590942,
+      "val_macro_f1": 0.39861725769399714,
+      "val_accuracy": 0.4015384615384615
+    },
+    {
+      "step": 700,
+      "train_loss": 0.571441650390625,
+      "val_macro_f1": 0.39331615111236884,
+      "val_accuracy": 0.3984615384615385
+    },
+    {
+      "step": 800,
+      "train_loss": 0.40707939863204956,
+      "val_macro_f1": 0.3946080023141131,
+      "val_accuracy": 0.4015384615384615
+    },
+    {
+      "step": 900,
+      "train_loss": 0.45214027166366577,
+      "val_macro_f1": 0.39771076059121485,
+      "val_accuracy": 0.4
+    }
+  ]
+}
