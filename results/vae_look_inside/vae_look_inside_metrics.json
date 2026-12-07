@@ -1,0 +1,11 @@
+{
+  "model": "vae_default",
+  "latent_dim": 128,
+  "active_units_var_gt_0.01": 127,
+  "mean_total_kl_nats": 75.1859130859375,
+  "silhouette_euclidean": -0.0583,
+  "silhouette_cosine": -0.0114,
+  "1nn_cosine_purity": 0.2785,
+  "5nn_cosine_purity": 0.229,
+  "mean_posterior_sigma": 0.6256
+}
