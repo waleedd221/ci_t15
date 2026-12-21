@@ -1,0 +1,16 @@
+{
+    "selected_run": "efficientnet_100_trial01",
+    "selection_metric": "validation_macro_f1",
+    "validation_metrics": {
+        "accuracy": 0.8207692307692308,
+        "macro_f1": 0.8189955956851133,
+        "loss": 0.6196961224996127
+    },
+    "test_metrics": {
+        "accuracy": 0.794,
+        "macro_f1": 0.791345040694587,
+        "loss": 0.6992821660041809
+    },
+    "checkpoint_sha256": "286bba8ca175b2f53d4c7a8e7545a617ebfcb9bdce99e1adfceceafff52fe811",
+    "commit": "e7ab118bd0109041575266acc8721ddb0547a61a"
+}
