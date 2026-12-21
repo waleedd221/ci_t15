@@ -1,0 +1,19 @@
+{
+  "run_id": "vit_100_trial04",
+  "checkpoint_sha256": "ccdbc89415f8fb6c50ef4c35fafb72d61c92aa08431cfb1fab3b4df8db2ac261",
+  "member": "Waleed",
+  "commit": "723bcf7",
+  "val": {
+    "accuracy": 0.6484615384615384,
+    "macro_f1": 0.6485193182916437,
+    "loss": 1.0220446674640362
+  },
+  "test": {
+    "accuracy": 0.62,
+    "macro_f1": 0.6201511706161369,
+    "loss": 1.0661310844421388
+  },
+  "parameters": 2730442,
+  "training_time_seconds": 1338.5373603499997,
+  "peak_gpu_memory_mb": 2893.62548828125
+}
