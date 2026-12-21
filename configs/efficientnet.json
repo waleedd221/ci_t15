@@ -1,0 +1,48 @@
+{
+    "shared_settings": {
+        "num_classes": 10,
+        "image_size": 64,
+        "batch_size": 128,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_steps": 3000,
+        "val_interval": 100,
+        "patience": 5,
+        "loss": "CrossEntropyLoss",
+        "selection_metric": "macro_f1",
+        "seeds": [
+            42,
+            43,
+            44
+        ],
+        "max_tuning_trials": 4,
+        "augmentation": {
+            "horizontal_flip": 0.5,
+            "random_crop_padding": 4
+        },
+        "architecture": "efficientnet_b0",
+        "initialization": "random",
+        "stem_stride": 1,
+        "labels_percent": 100,
+        "normalization": null
+    },
+    "trials": [
+        {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001
+        },
+        {
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0001
+        },
+        {
+            "learning_rate": 0.0001,
+            "weight_decay": 0.0001
+        },
+        {
+            "learning_rate": 0.001,
+            "weight_decay": 0.001
+        }
+    ]
+}
