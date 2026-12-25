@@ -1,0 +1,24 @@
+{
+  "winner_run_id": "opt_sgd_nesterov_lr0p01_s42",
+  "winner_optimizer": "SGD_Nesterov",
+  "winner_lr": 0.01,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "seed_val_f1_pct": [
+    84.154,
+    82.248,
+    85.052
+  ],
+  "mean_val_f1_pct": 83.818,
+  "sample_std_val_f1_pct": 1.4319,
+  "test_loss": 0.65697,
+  "test_acc": 0.814,
+  "test_f1": 0.8118,
+  "precision": "fp32",
+  "augmentation": "per_image_hflip_crop4_zeros",
+  "scratch_adamw_val_f1": 0.80709,
+  "pytorch_adamw_val_f1": 0.83012
+}

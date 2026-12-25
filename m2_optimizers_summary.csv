@@ -1,0 +1,6 @@
+optimizer,best_lr,val_acc,val_f1,best_step,steps_to_90pct_peak,time_s,status
+SGD_Nesterov,0.01,84.23%,84.15%,2700,1300,676.93,completed
+RMSprop,0.001,76.92%,77.01%,2200,1400,609.26,early_stopped
+Adam,0.001,83.61%,83.63%,3000,1400,678.81,completed
+NAdam,0.002,82.85%,83.13%,2700,1200,678.18,completed
+AdamW,0.001,83.15%,83.01%,3000,1000,683.69,completed
