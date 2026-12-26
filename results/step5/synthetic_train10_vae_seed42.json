@@ -1,0 +1,28 @@
+{
+  "source": "TRAIN10 codes only (labelled 10 %)",
+  "n_codes": 1170,
+  "per_class": 117,
+  "n_generated": 1170,
+  "covariance": "ledoit_wolf",
+  "jitter": 1e-05,
+  "seed": 42,
+  "shrinkage_per_class": {
+    "0": 0.6682226796248348,
+    "1": 0.6645848380092728,
+    "2": 0.6655122877549972,
+    "3": 0.6397154636873227,
+    "4": 0.4146965144594494,
+    "5": 0.6113021544328066,
+    "6": 0.5603822843936154,
+    "7": 0.5876440840046363,
+    "8": 0.5652830620813307,
+    "9": 0.5880196699456438
+  },
+  "generator": "vae_default_final",
+  "generator_sha256": "fafe38336412197db07fea8cdddc82c562259da138029477367e88c175a52b2e",
+  "generator_choice": "lowest FID in step 3/4 (original VAE)",
+  "member": "Waleed",
+  "commit": "PUT_HASH_HERE",
+  "file": "/content/drive/MyDrive/ci_t15/step5/synthetic_train10_vae_seed42.npz",
+  "sha256": "f5e56b025e35e0a28ab7a9168f8712b079563ff3a242940d61a1e14316a6bd8d"
+}

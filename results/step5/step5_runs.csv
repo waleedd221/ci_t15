@@ -1,0 +1,7 @@
+run_id,ratio,seed,n_train,val_acc,val_f1,test_acc,test_f1,best_step,status,time_s
+step5_ratio0_s42,0,42,1170,60.77,60.4,57.8,57.73,1700,early_stopped,418.18
+step5_ratio0_s43,0,43,1170,56.31,56.29,52.8,52.84,900,early_stopped,269.54
+step5_ratio0_s44,0,44,1170,57.69,57.47,54.4,53.99,1100,early_stopped,309.08
+step5_ratio1_s42,1,42,2340,59.92,59.73,51.4,50.7,2400,early_stopped,585.49
+step5_ratio1_s43,1,43,2340,53.08,52.78,47.2,46.27,700,early_stopped,242.74
+step5_ratio1_s44,1,44,2340,53.46,52.58,45.0,44.19,1300,early_stopped,363.73

@@ -1,0 +1,110 @@
+{
+  "ratio0": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "best_val_acc": {
+      "values": [
+        60.77,
+        56.31,
+        57.69
+      ],
+      "mean": 58.26,
+      "sd": 2.28
+    },
+    "best_val_f1": {
+      "values": [
+        60.4,
+        56.29,
+        57.47
+      ],
+      "mean": 58.05,
+      "sd": 2.12
+    },
+    "test_acc": {
+      "values": [
+        57.8,
+        52.8,
+        54.4
+      ],
+      "mean": 55.0,
+      "sd": 2.55
+    },
+    "test_f1": {
+      "values": [
+        57.73,
+        52.84,
+        53.99
+      ],
+      "mean": 54.85,
+      "sd": 2.55
+    }
+  },
+  "ratio1": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "best_val_acc": {
+      "values": [
+        59.92,
+        53.08,
+        53.46
+      ],
+      "mean": 55.49,
+      "sd": 3.85
+    },
+    "best_val_f1": {
+      "values": [
+        59.73,
+        52.78,
+        52.58
+      ],
+      "mean": 55.03,
+      "sd": 4.07
+    },
+    "test_acc": {
+      "values": [
+        51.4,
+        47.2,
+        45.0
+      ],
+      "mean": 47.87,
+      "sd": 3.25
+    },
+    "test_f1": {
+      "values": [
+        50.7,
+        46.27,
+        44.19
+      ],
+      "mean": 47.05,
+      "sd": 3.32
+    }
+  },
+  "verdicts": {
+    "best_val_f1": {
+      "gap_ratio1_minus_ratio0": -3.02,
+      "larger_sd": 4.07,
+      "verdict": "no real difference"
+    },
+    "test_f1": {
+      "gap_ratio1_minus_ratio0": -7.8,
+      "larger_sd": 3.32,
+      "verdict": "harms"
+    },
+    "best_val_acc": {
+      "gap_ratio1_minus_ratio0": -2.77,
+      "larger_sd": 3.85,
+      "verdict": "no real difference"
+    },
+    "test_acc": {
+      "gap_ratio1_minus_ratio0": -7.13,
+      "larger_sd": 3.25,
+      "verdict": "harms"
+    }
+  }
+}
