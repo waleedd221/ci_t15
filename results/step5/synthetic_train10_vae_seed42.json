@@ -22,7 +22,8 @@
   "generator_sha256": "fafe38336412197db07fea8cdddc82c562259da138029477367e88c175a52b2e",
   "generator_choice": "lowest FID in step 3/4 (original VAE)",
   "member": "Waleed",
-  "commit": "PUT_HASH_HERE",
+  "commit": "d18784f",
   "file": "/content/drive/MyDrive/ci_t15/step5/synthetic_train10_vae_seed42.npz",
-  "sha256": "f5e56b025e35e0a28ab7a9168f8712b079563ff3a242940d61a1e14316a6bd8d"
+  "sha256": "f5e56b025e35e0a28ab7a9168f8712b079563ff3a242940d61a1e14316a6bd8d",
+  "metadata_correction": "commit placeholder replaced after the run with d18784f, the code commit used for these runs"
 }

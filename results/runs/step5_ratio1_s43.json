@@ -1,6 +1,6 @@
 {
   "member": "Waleed",
-  "commit": "PUT_HASH_HERE",
+  "commit": "d18784f",
   "status": "early_stopped",
   "run_id": "step5_ratio1_s43",
   "step": 5,
@@ -120,5 +120,6 @@
       0.48013,
       0.49972
     ]
-  }
+  },
+  "metadata_correction": "commit placeholder replaced after the run with d18784f, the code commit used for these runs"
 }
