@@ -1,0 +1,40 @@
+{
+  "classifier": "SmallResNet18",
+  "optimizer": "SGD_Nesterov",
+  "learning_rate": 0.01,
+  "classifier_seed": 42,
+  "classifier_checkpoint": "Copy of opt_sgd_nesterov_lr0p01_s42_best.pt",
+  "classifier_sha256": "518ea2137bdafbee66703a7b4bdb4b9dba5964511631a0aceb6dc291d97afb7d",
+  "classifier_val_accuracy": 0.8423076923076923,
+  "classifier_val_macro_f1": 0.8415416280061452,
+  "sampling_seed": 43,
+  "images_per_class": 500,
+  "images_per_generator": 5000,
+  "total_images": 20000,
+  "results": [
+    {
+      "Generator": "Original VAE",
+      "Generated Images": 5000,
+      "Correct Predictions": 850,
+      "Classifier Agreement (%)": 17.0
+    },
+    {
+      "Generator": "VAE-GAN Lambda 20",
+      "Generated Images": 5000,
+      "Correct Predictions": 907,
+      "Classifier Agreement (%)": 18.14
+    },
+    {
+      "Generator": "VAE-GAN Lambda 5",
+      "Generated Images": 5000,
+      "Correct Predictions": 945,
+      "Classifier Agreement (%)": 18.9
+    },
+    {
+      "Generator": "VAE-GAN Reduced D LR",
+      "Generated Images": 5000,
+      "Correct Predictions": 859,
+      "Classifier Agreement (%)": 17.18
+    }
+  ]
+}

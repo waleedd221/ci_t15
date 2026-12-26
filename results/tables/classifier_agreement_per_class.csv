@@ -1,0 +1,41 @@
+Generator,Class,Generated Images,Correct Predictions,Agreement (%)
+Original VAE,Basenji,500,0,0.0
+Original VAE,Pug,500,0,0.0
+Original VAE,Grey fox,500,8,1.6
+Original VAE,Brown bear,500,59,11.799999999999999
+Original VAE,Weevil,500,200,40.0
+Original VAE,Binoculars,500,70,14.000000000000002
+Original VAE,Folding chair,500,0,0.0
+Original VAE,Home theater,500,1,0.2
+Original VAE,Television,500,38,7.6
+Original VAE,Dough,500,474,94.8
+VAE-GAN Lambda 20,Basenji,500,0,0.0
+VAE-GAN Lambda 20,Pug,500,1,0.2
+VAE-GAN Lambda 20,Grey fox,500,134,26.8
+VAE-GAN Lambda 20,Brown bear,500,238,47.599999999999994
+VAE-GAN Lambda 20,Weevil,500,107,21.4
+VAE-GAN Lambda 20,Binoculars,500,0,0.0
+VAE-GAN Lambda 20,Folding chair,500,0,0.0
+VAE-GAN Lambda 20,Home theater,500,0,0.0
+VAE-GAN Lambda 20,Television,500,1,0.2
+VAE-GAN Lambda 20,Dough,500,426,85.2
+VAE-GAN Lambda 5,Basenji,500,0,0.0
+VAE-GAN Lambda 5,Pug,500,3,0.6
+VAE-GAN Lambda 5,Grey fox,500,96,19.2
+VAE-GAN Lambda 5,Brown bear,500,281,56.2
+VAE-GAN Lambda 5,Weevil,500,139,27.800000000000004
+VAE-GAN Lambda 5,Binoculars,500,7,1.4000000000000001
+VAE-GAN Lambda 5,Folding chair,500,0,0.0
+VAE-GAN Lambda 5,Home theater,500,0,0.0
+VAE-GAN Lambda 5,Television,500,2,0.4
+VAE-GAN Lambda 5,Dough,500,417,83.39999999999999
+VAE-GAN Reduced D LR,Basenji,500,0,0.0
+VAE-GAN Reduced D LR,Pug,500,0,0.0
+VAE-GAN Reduced D LR,Grey fox,500,136,27.200000000000003
+VAE-GAN Reduced D LR,Brown bear,500,140,28.000000000000004
+VAE-GAN Reduced D LR,Weevil,500,152,30.4
+VAE-GAN Reduced D LR,Binoculars,500,8,1.6
+VAE-GAN Reduced D LR,Folding chair,500,0,0.0
+VAE-GAN Reduced D LR,Home theater,500,0,0.0
+VAE-GAN Reduced D LR,Television,500,7,1.4000000000000001
+VAE-GAN Reduced D LR,Dough,500,416,83.2

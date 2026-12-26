@@ -1,0 +1,16 @@
+{
+  "run_id": "vae_resize_decoder_seed42_20261222_200807",
+  "author": "Hana Alaa",
+  "status": "running",
+  "initial_weights": "vae_default_final.pt",
+  "decoder": "nearest_upsampling_conv2d",
+  "encoder_frozen": true,
+  "latent_dim": 128,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "batch_size": 128,
+  "beta": 1.0,
+  "seed": 42,
+  "history": []
+}

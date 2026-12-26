@@ -1,0 +1,4 @@
+Method,Generated Images,Real Images,FID
+Standard Gaussian,5000,11700,230.9842529296875
+Fitted Gaussian,5000,11700,245.92787170410156
+Class-conditional Gaussian,5000,11700,247.21746826171875

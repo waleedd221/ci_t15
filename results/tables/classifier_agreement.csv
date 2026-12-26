@@ -1,0 +1,5 @@
+Generator,Generated Images,Correct Predictions,Classifier Agreement (%)
+Original VAE,5000,850,17.0
+VAE-GAN Lambda 20,5000,907,18.14
+VAE-GAN Lambda 5,5000,945,18.9
+VAE-GAN Reduced D LR,5000,859,17.18
