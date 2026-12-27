@@ -1,0 +1,14 @@
+{
+ "run_id": "resnet18_t1",
+ "checkpoint_sha256": "1d6194e148293eddac4db45b9ecaa824e445613ef315f0def5fbb23c3b1acb9b",
+ "val": {
+  "acc": 83.77,
+  "f1": 83.85,
+  "loss": 0.5246
+ },
+ "test": {
+  "acc": 80.8,
+  "f1": 80.87,
+  "loss": 0.6023
+ }
+}
